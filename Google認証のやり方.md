@@ -16,28 +16,28 @@ $ keytool -exportcert -list -v -alias <your-key-name> -keystore <path-to-product
 	 SHA256: (SHA256のフィンガープリント)
 ```
 
-firebase consoleにアクセスし、  
-ギア⚙マーク   
+firebase consoleにアクセス  
+→ギア⚙マーク   
 →プロジェクトを設定  
 →Google認証を行うアプリ  
 →フィンガープリントを追加  
 で取得した2つのフィンガープリントを追加する。
 
-## sign in method有効化
+## Sign-in method有効化
 
-firebase consoleにアクセスし、  
+firebase consoleにアクセス  
 →左メニューのAuthentication  
-→Sign-in methodタブ
+→Sign-in methodタブ  
 →プロバイダGoogleを有効化
 
 ## Google APIsのOAuth同意画面設定
 
-https://console.developers.google.com/apis/dashboard にアクセス
-→プロジェクトを選択
-→アプリに紐づくプロジェクトを選択
-→左メニューのOAuth同意画面
-→内部または外部でお好きな方を選択し作成
-→サポートメールを入力
+https://console.developers.google.com/apis/dashboard にアクセス  
+→プロジェクトを選択  
+→アプリに紐づくプロジェクトを選択  
+→左メニューのOAuth同意画面  
+→内部または外部でお好きな方を選択し作成  
+→サポートメールを入力  
 →保存
 
 # コード
@@ -52,6 +52,8 @@ dependencies:
 ターミナルで`$ flutter pub get`
 
 ## ログイン処理
+https://pub.dev/packages/firebase_auth#use-the-plugin を参照
+アプリ全体に
 
 # 参考
 https://pub.dev/packages/firebase_auth
