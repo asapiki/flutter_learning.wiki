@@ -52,8 +52,9 @@ dependencies:
 ターミナルで`$ flutter pub get`
 
 ## ログイン処理
-https://pub.dev/packages/firebase_auth#use-the-plugin を参照
-アプリ全体に
+https://pub.dev/packages/firebase_auth#use-the-plugin を参照  
+StatefulWidgetにFirebaseUserをもたせておいて、nullのときはログイン画面、非nullのときはメイン画面を表示する。  
+ログイン画面にログインボタンを配し、押下時に_handleSignIn()を呼び出してFirebaseUserが返ってきたらsetStateでWidgetにもたせたFirebaseUserにセットする。
 
 # 参考
 https://pub.dev/packages/firebase_auth
